@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 29 November 2026** — refreshed 08:39 CET
+📅 **Sunday, 29 November 2026** — refreshed 22:11 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 1°C (feels -3°C) · Overcast 
+🌫️ **Eindhoven**: 2°C (feels -1°C) · Fog
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-- [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
 <!-- HN:end -->
 
 ---
