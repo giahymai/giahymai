@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 29 November 2026** — refreshed 22:11 CET
+📅 **Monday, 30 November 2026** — refreshed 09:20 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:17:03 AM  ·  🌇 **Sunset** 4:35:24 PM
-✨ **Golden hour** 3:37:50 PM  ·  ⏳ **Day length** 8:18:20
-🌖 **Moon**: Waning Gibbous (70% lit)
+🌅 **Sunrise** 8:18:29 AM  ·  🌇 **Sunset** 4:34:42 PM
+✨ **Golden hour** 3:36:51 PM  ·  ⏳ **Day length** 8:16:12
+🌗 **Moon**: Last Quarter (59% lit)
 
-> 🔭 *There are more stars in the universe than grains of sand on Earth's beaches.*
+> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌫️ **Eindhoven**: 2°C (feels -1°C) · Fog
+🌡️ **Eindhoven**: 2°C (feels -1°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 QWERTY was designed to slow typists down so mechanical typewriters wouldn't jam.
+💡 The first 1GB hard drive (1980) weighed over 250 kg and cost $40,000.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
-- [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
-- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
+- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
 <!-- HN:end -->
 
 ---
