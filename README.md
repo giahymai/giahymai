@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Monday, 30 November 2026** — refreshed 09:20 CET
+📅 **Tuesday, 01 December 2026** — refreshed 03:32 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:18:29 AM  ·  🌇 **Sunset** 4:34:42 PM
-✨ **Golden hour** 3:36:51 PM  ·  ⏳ **Day length** 8:16:12
-🌗 **Moon**: Last Quarter (59% lit)
+🌅 **Sunrise** 8:19:53 AM  ·  🌇 **Sunset** 4:34:03 PM
+✨ **Golden hour** 3:35:56 PM  ·  ⏳ **Day length** 8:14:09
+🌗 **Moon**: Last Quarter (48% lit)
 
-> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
+> 🔭 *Saturn is less dense than water — it would float in a big enough bathtub.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 2°C (feels -1°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 3°C (feels -0°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The first 1GB hard drive (1980) weighed over 250 kg and cost $40,000.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
-- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
+- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
 <!-- HN:end -->
 
 ---
