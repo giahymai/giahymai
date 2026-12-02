@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Tuesday, 01 December 2026** — refreshed 03:32 CET
+📅 **Wednesday, 02 December 2026** — refreshed 03:46 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:19:53 AM  ·  🌇 **Sunset** 4:34:03 PM
-✨ **Golden hour** 3:35:56 PM  ·  ⏳ **Day length** 8:14:09
-🌗 **Moon**: Last Quarter (48% lit)
+🌅 **Sunrise** 8:21:15 AM  ·  🌇 **Sunset** 4:33:27 PM
+✨ **Golden hour** 3:35:04 PM  ·  ⏳ **Day length** 8:12:11
+🌗 **Moon**: Last Quarter (37% lit)
 
-> 🔭 *Saturn is less dense than water — it would float in a big enough bathtub.*
+> 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 3°C (feels -0°C) · Overcast 
+🌡️ **Eindhoven**: 6°C (feels 3°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 `git` was written by Linus Torvalds in about 10 days in 2005.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
-- [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
-- [Best Buy will officially sell physical media in stores again](https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [Advent of Code 2026](https://adventofcode.com/)
+- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
+- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 <!-- HN:end -->
 
 ---
