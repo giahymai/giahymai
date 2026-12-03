@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 02 December 2026** — refreshed 03:46 CET
+📅 **Thursday, 03 December 2026** — refreshed 08:42 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:21:15 AM  ·  🌇 **Sunset** 4:33:27 PM
-✨ **Golden hour** 3:35:04 PM  ·  ⏳ **Day length** 8:12:11
-🌗 **Moon**: Last Quarter (37% lit)
+🌅 **Sunrise** 8:22:36 AM  ·  🌇 **Sunset** 4:32:54 PM
+✨ **Golden hour** 3:34:16 PM  ·  ⏳ **Day length** 8:10:18
+🌘 **Moon**: Waning Crescent (28% lit)
 
 > 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 6°C (feels 3°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 7°C (feels 6°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 `git` was written by Linus Torvalds in about 10 days in 2005.
+💡 Java was originally called 'Oak', after a tree outside James Gosling's office.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
-- [Advent of Code 2026](https://adventofcode.com/)
-- [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
-- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
 <!-- HN:end -->
 
 ---
