@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 04 December 2026** — refreshed 09:38 CET
+📅 **Friday, 04 December 2026** — refreshed 22:32 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌫️ **Eindhoven**: 6°C (feels 4°C) · Fog
+🌡️ **Eindhoven**: 7°C (feels 6°C) · Cloudy 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
-- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
-- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
+- [Rare books destroyed in freakish truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
 <!-- HN:end -->
 
 ---
