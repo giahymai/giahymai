@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 03 December 2026** — refreshed 08:42 CET
+📅 **Friday, 04 December 2026** — refreshed 09:38 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:22:36 AM  ·  🌇 **Sunset** 4:32:54 PM
-✨ **Golden hour** 3:34:16 PM  ·  ⏳ **Day length** 8:10:18
-🌘 **Moon**: Waning Crescent (28% lit)
+🌅 **Sunrise** 8:23:54 AM  ·  🌇 **Sunset** 4:32:25 PM
+✨ **Golden hour** 3:33:31 PM  ·  ⏳ **Day length** 8:08:30
+🌘 **Moon**: Waning Crescent (19% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *Saturn is less dense than water — it would float in a big enough bathtub.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 7°C (feels 6°C) · Patchy rain nearby
+🌫️ **Eindhoven**: 6°C (feels 4°C) · Fog
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Java was originally called 'Oak', after a tree outside James Gosling's office.
+💡 The `null` reference was called a 'billion-dollar mistake' by its own inventor, Tony Hoare.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
+- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
 <!-- HN:end -->
 
 ---
