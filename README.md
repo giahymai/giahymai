@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 04 December 2026** — refreshed 22:32 CET
+📅 **Saturday, 05 December 2026** — refreshed 08:56 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:23:54 AM  ·  🌇 **Sunset** 4:32:25 PM
-✨ **Golden hour** 3:33:31 PM  ·  ⏳ **Day length** 8:08:30
-🌘 **Moon**: Waning Crescent (19% lit)
+🌅 **Sunrise** 8:25:11 AM  ·  🌇 **Sunset** 4:31:58 PM
+✨ **Golden hour** 3:32:50 PM  ·  ⏳ **Day length** 8:06:47
+🌘 **Moon**: Waning Crescent (12% lit)
 
-> 🔭 *Saturn is less dense than water — it would float in a big enough bathtub.*
+> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 7°C (feels 6°C) · Cloudy 
+🌡️ **Eindhoven**: 5°C (feels 3°C) · Cloudy 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The `null` reference was called a 'billion-dollar mistake' by its own inventor, Tony Hoare.
+💡 Ada Lovelace wrote the first algorithm intended for a machine, ~100 years before computers existed.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
-- [Rare books destroyed in freakish truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
-- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
 <!-- HN:end -->
 
 ---
