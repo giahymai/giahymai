@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 06 December 2026** — refreshed 22:08 CET
+📅 **Monday, 07 December 2026** — refreshed 09:17 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:26:25 AM  ·  🌇 **Sunset** 4:31:35 PM
-✨ **Golden hour** 3:32:13 PM  ·  ⏳ **Day length** 8:05:10
-🌘 **Moon**: Waning Crescent (6% lit)
+🌅 **Sunrise** 8:27:37 AM  ·  🌇 **Sunset** 4:31:16 PM
+✨ **Golden hour** 3:31:40 PM  ·  ⏳ **Day length** 8:03:38
+🌑 **Moon**: New Moon (2% lit)
 
-> 🔭 *Jupiter's Great Red Spot is a storm raging for at least 350 years.*
+> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 4°C (feels 2°C) · Cloudy 
+🌡️ Weather unavailable (HTTPError)
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Java was originally called 'Oak', after a tree outside James Gosling's office.
+💡 The '@' in email was chosen by Ray Tomlinson in 1971 because it was rarely used in names.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
-- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
-- [How fast can you break an elliptic curve?](https://ecdlp.live/)
-- [I Randomly Started Caring About Coconut Water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)
+- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 <!-- HN:end -->
 
 ---
