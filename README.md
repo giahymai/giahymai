@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 09 December 2026** — refreshed 05:31 CET
+📅 **Wednesday, 09 December 2026** — refreshed 22:18 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 4°C (feels 1°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 8°C (feels 6°C) · Partly Cloudy 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
-- [Vega](https://www.nianticspatial.com/blog/vega)
+- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
+- [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
+- [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
 <!-- HN:end -->
 
 ---
