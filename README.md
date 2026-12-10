@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 09 December 2026** — refreshed 22:18 CET
+📅 **Thursday, 10 December 2026** — refreshed 15:53 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:29:54 AM  ·  🌇 **Sunset** 4:30:46 PM
-✨ **Golden hour** 3:30:46 PM  ·  ⏳ **Day length** 8:00:51
-🌑 **Moon**: New Moon (0% lit)
+🌅 **Sunrise** 8:30:59 AM  ·  🌇 **Sunset** 4:30:36 PM
+✨ **Golden hour** 3:30:25 PM  ·  ⏳ **Day length** 7:59:37
+🌑 **Moon**: New Moon (2% lit)
 
-> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
+> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 6°C) · Partly Cloudy 
+🌡️ **Eindhoven**: 11°C (feels 7°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)
-- [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)
-- [Proofs for Free](https://elm-lang.org/news/proofs-for-free)
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+- [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+- [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
 <!-- HN:end -->
 
 ---
