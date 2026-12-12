@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 12 December 2026** — refreshed 07:33 CET
+📅 **Saturday, 12 December 2026** — refreshed 23:51 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌫️ **Eindhoven**: 3°C (feels -0°C) · Mist
+🌡️ **Eindhoven**: 3°C (feels -1°C) · Cloudy 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
 <!-- HN:end -->
 
 ---
