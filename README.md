@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 12 December 2026** — refreshed 23:51 CET
+📅 **Sunday, 13 December 2026** — refreshed 14:40 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:33:01 AM  ·  🌇 **Sunset** 4:30:27 PM
-✨ **Golden hour** 3:29:56 PM  ·  ⏳ **Day length** 7:57:26
-🌒 **Moon**: Waxing Crescent (10% lit)
+🌅 **Sunrise** 8:33:58 AM  ·  🌇 **Sunset** 4:30:27 PM
+✨ **Golden hour** 3:29:48 PM  ·  ⏳ **Day length** 7:56:29
+🌒 **Moon**: Waxing Crescent (17% lit)
 
-> 🔭 *A teaspoon of neutron star would weigh about a billion tonnes.*
+> 🔭 *A supermoon looks ~14% bigger and ~30% brighter than a micromoon.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 3°C (feels -1°C) · Cloudy 
+🌡️ **Eindhoven**: 9°C (feels 6°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The '@' in email was chosen by Ray Tomlinson in 1971 because it was rarely used in names.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
-- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
-- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
+- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
+- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
 <!-- HN:end -->
 
 ---
