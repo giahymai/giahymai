@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 13 December 2026** — refreshed 14:40 CET
+📅 **Monday, 14 December 2026** — refreshed 09:31 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:33:58 AM  ·  🌇 **Sunset** 4:30:27 PM
-✨ **Golden hour** 3:29:48 PM  ·  ⏳ **Day length** 7:56:29
-🌒 **Moon**: Waxing Crescent (17% lit)
+🌅 **Sunrise** 8:34:52 AM  ·  🌇 **Sunset** 4:30:31 PM
+✨ **Golden hour** 3:29:44 PM  ·  ⏳ **Day length** 7:55:39
+🌒 **Moon**: Waxing Crescent (24% lit)
 
-> 🔭 *A supermoon looks ~14% bigger and ~30% brighter than a micromoon.*
+> 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 9°C (feels 6°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 6°C (feels 3°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 Python is named after Monty Python, not the snake.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
-- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+- [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
+- [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
+- [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
 <!-- HN:end -->
 
 ---
