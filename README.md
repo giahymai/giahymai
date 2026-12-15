@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Monday, 14 December 2026** — refreshed 09:31 CET
+📅 **Tuesday, 15 December 2026** — refreshed 11:49 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:34:52 AM  ·  🌇 **Sunset** 4:30:31 PM
-✨ **Golden hour** 3:29:44 PM  ·  ⏳ **Day length** 7:55:39
-🌒 **Moon**: Waxing Crescent (24% lit)
+🌅 **Sunrise** 8:35:43 AM  ·  🌇 **Sunset** 4:30:39 PM
+✨ **Golden hour** 3:29:44 PM  ·  ⏳ **Day length** 7:54:55
+🌓 **Moon**: First Quarter (33% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *The Moon drifts ~3.8 cm farther from Earth every year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 6°C (feels 3°C) · Overcast 
+🌡️ **Eindhoven**: 10°C (feels 7°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Python is named after Monty Python, not the snake.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
-- [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
-- [High Disruption WhatsApp Business API](https://metastatus.com/whatsapp-business-api)
-- [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+- [Skydive](https://openai.com/index/meet-skydive/)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 <!-- HN:end -->
 
 ---
