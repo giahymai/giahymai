@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Tuesday, 15 December 2026** — refreshed 11:49 CET
+📅 **Wednesday, 16 December 2026** — refreshed 07:45 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:35:43 AM  ·  🌇 **Sunset** 4:30:39 PM
-✨ **Golden hour** 3:29:44 PM  ·  ⏳ **Day length** 7:54:55
-🌓 **Moon**: First Quarter (33% lit)
+🌅 **Sunrise** 8:36:32 AM  ·  🌇 **Sunset** 4:30:49 PM
+✨ **Golden hour** 3:29:49 PM  ·  ⏳ **Day length** 7:54:17
+🌓 **Moon**: First Quarter (42% lit)
 
-> 🔭 *The Moon drifts ~3.8 cm farther from Earth every year.*
+> 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 10°C (feels 7°C) · Overcast 
+🌡️ **Eindhoven**: 9°C (feels 7°C) · Cloudy 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 The '@' in email was chosen by Ray Tomlinson in 1971 because it was rarely used in names.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-- [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
-- [Skydive](https://openai.com/index/meet-skydive/)
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
 <!-- HN:end -->
 
 ---
