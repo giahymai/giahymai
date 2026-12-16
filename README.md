@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 16 December 2026** — refreshed 07:45 CET
+📅 **Wednesday, 16 December 2026** — refreshed 18:54 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 9°C (feels 7°C) · Cloudy 
+🌡️ **Eindhoven**: 9°C (feels 6°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
 <!-- HN:end -->
 
 ---
