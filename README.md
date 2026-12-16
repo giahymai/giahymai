@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 16 December 2026** — refreshed 18:54 CET
+📅 **Thursday, 17 December 2026** — refreshed 01:52 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:36:32 AM  ·  🌇 **Sunset** 4:30:49 PM
-✨ **Golden hour** 3:29:49 PM  ·  ⏳ **Day length** 7:54:17
-🌓 **Moon**: First Quarter (42% lit)
+🌅 **Sunrise** 8:37:17 AM  ·  🌇 **Sunset** 4:31:03 PM
+✨ **Golden hour** 3:29:58 PM  ·  ⏳ **Day length** 7:53:46
+🌓 **Moon**: First Quarter (52% lit)
 
 > 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 9°C (feels 6°C) · Overcast 
+🌡️ **Eindhoven**: 8°C (feels 5°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
-- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+- [Own Your Phone Initiative](https://www.ownyourphone.org/)
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
 <!-- HN:end -->
 
 ---
