@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 17 December 2026** — refreshed 14:41 CET
+📅 **Thursday, 17 December 2026** — refreshed 23:54 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 10°C (feels 8°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 8°C (feels 6°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
-- [The end of Anna's Archive](https://annas-archive.gl/)
-- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
-- [Own Your Phone](https://www.ownyourphone.org/)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+- [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
 <!-- HN:end -->
 
 ---
