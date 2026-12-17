@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 17 December 2026** — refreshed 07:17 CET
+📅 **Thursday, 17 December 2026** — refreshed 14:41 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 5°C) · Light drizzle
+🌡️ **Eindhoven**: 10°C (feels 8°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -40,8 +40,8 @@
 <!-- HN:start -->
 - [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 - [The end of Anna's Archive](https://annas-archive.gl/)
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
 - [Own Your Phone](https://www.ownyourphone.org/)
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 <!-- HN:end -->
 
 ---
