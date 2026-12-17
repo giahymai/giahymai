@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 17 December 2026** — refreshed 01:52 CET
+📅 **Thursday, 17 December 2026** — refreshed 07:17 CET
 <!-- DATE:end -->
 
 ---
@@ -22,26 +22,26 @@
 ✨ **Golden hour** 3:29:58 PM  ·  ⏳ **Day length** 7:53:46
 🌓 **Moon**: First Quarter (52% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *Footprints on the Moon may last millions of years — there's no wind.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 5°C) · Overcast 
+🌡️ **Eindhoven**: 8°C (feels 5°C) · Light drizzle
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The '@' in email was chosen by Ray Tomlinson in 1971 because it was rarely used in names.
+💡 Python is named after Monty Python, not the snake.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 - [The end of Anna's Archive](https://annas-archive.gl/)
-- [Own Your Phone Initiative](https://www.ownyourphone.org/)
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
+- [Own Your Phone](https://www.ownyourphone.org/)
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
 <!-- HN:end -->
 
 ---
