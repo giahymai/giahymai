@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 17 December 2026** — refreshed 23:54 CET
+📅 **Friday, 18 December 2026** — refreshed 06:44 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:37:17 AM  ·  🌇 **Sunset** 4:31:03 PM
-✨ **Golden hour** 3:29:58 PM  ·  ⏳ **Day length** 7:53:46
-🌓 **Moon**: First Quarter (52% lit)
+🌅 **Sunrise** 8:38:00 AM  ·  🌇 **Sunset** 4:31:21 PM
+✨ **Golden hour** 3:30:12 PM  ·  ⏳ **Day length** 7:53:21
+🌓 **Moon**: First Quarter (63% lit)
 
-> 🔭 *Footprints on the Moon may last millions of years — there's no wind.*
+> 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 6°C) · Overcast 
+🌡️ **Eindhoven**: 9°C (feels 6°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Python is named after Monty Python, not the snake.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
 - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-- [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-- [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html)
+- [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
+- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
 <!-- HN:end -->
 
 ---
