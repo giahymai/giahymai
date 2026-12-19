@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 19 December 2026** — refreshed 18:47 CET
+📅 **Saturday, 19 December 2026** — refreshed 23:01 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 10°C (feels 7°C) · Overcast
+🌙 **Eindhoven**: 9°C (feels 7°C) · Clear
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
-- [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
+- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
+- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
 - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
-- [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
 <!-- HN:end -->
 
 ---
