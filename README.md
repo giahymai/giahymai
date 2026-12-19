@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 18 December 2026** — refreshed 23:44 CET
+📅 **Saturday, 19 December 2026** — refreshed 06:36 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:38:00 AM  ·  🌇 **Sunset** 4:31:21 PM
-✨ **Golden hour** 3:30:12 PM  ·  ⏳ **Day length** 7:53:21
-🌓 **Moon**: First Quarter (63% lit)
+🌅 **Sunrise** 8:38:39 AM  ·  🌇 **Sunset** 4:31:42 PM
+✨ **Golden hour** 3:30:29 PM  ·  ⏳ **Day length** 7:53:02
+🌔 **Moon**: Waxing Gibbous (73% lit)
 
 > 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-⛅ **Eindhoven**: 9°C (feels 6°C) · Partly cloudy
+☁️ **Eindhoven**: 8°C (feels 5°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 The `null` reference was called a 'billion-dollar mistake' by its own inventor, Tony Hoare.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 - [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-- [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
-- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)
-- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 <!-- HN:end -->
 
 ---
