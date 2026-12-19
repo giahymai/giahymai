@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 19 December 2026** — refreshed 13:43 CET
+📅 **Saturday, 19 December 2026** — refreshed 18:47 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 4°C) · Moderate rain
+☁️ **Eindhoven**: 10°C (feels 7°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
-- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
+- [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
+- [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
 <!-- HN:end -->
 
 ---
