@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 20 December 2026** — refreshed 13:50 CET
+📅 **Sunday, 20 December 2026** — refreshed 19:03 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 9°C (feels 7°C) · Overcast
+☁️ **Eindhoven**: 10°C (feels 9°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+- [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-- [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
-- [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 <!-- HN:end -->
 
 ---
