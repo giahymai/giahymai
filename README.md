@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 20 December 2026** — refreshed 19:03 CET
+📅 **Sunday, 20 December 2026** — refreshed 23:18 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 10°C (feels 9°C) · Overcast
+☁️ **Eindhoven**: 7°C (feels 7°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-- [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
-- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 <!-- HN:end -->
 
 ---
