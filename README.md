@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 20 December 2026** — refreshed 06:24 CET
+📅 **Sunday, 20 December 2026** — refreshed 13:50 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 7°C (feels 4°C) · Overcast
+☁️ **Eindhoven**: 9°C (feels 7°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
-- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
-- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
-- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+- [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
+- [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
 <!-- HN:end -->
 
 ---
