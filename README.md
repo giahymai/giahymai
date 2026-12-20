@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 19 December 2026** — refreshed 23:01 CET
+📅 **Sunday, 20 December 2026** — refreshed 06:24 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:38:39 AM  ·  🌇 **Sunset** 4:31:42 PM
-✨ **Golden hour** 3:30:29 PM  ·  ⏳ **Day length** 7:53:02
-🌔 **Moon**: Waxing Gibbous (73% lit)
+🌅 **Sunrise** 8:39:16 AM  ·  🌇 **Sunset** 4:32:06 PM
+✨ **Golden hour** 3:30:52 PM  ·  ⏳ **Day length** 7:52:50
+🌔 **Moon**: Waxing Gibbous (82% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *A supermoon looks ~14% bigger and ~30% brighter than a micromoon.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌙 **Eindhoven**: 9°C (feels 7°C) · Clear
+☁️ **Eindhoven**: 7°C (feels 4°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The `null` reference was called a 'billion-dollar mistake' by its own inventor, Tony Hoare.
+💡 The first 1GB hard drive (1980) weighed over 250 kg and cost $40,000.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)
-- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 <!-- HN:end -->
 
 ---
