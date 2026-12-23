@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 23 December 2026** — refreshed 00:51 CET
+📅 **Wednesday, 23 December 2026** — refreshed 07:29 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:40:19 AM  ·  🌇 **Sunset** 4:33:04 PM
-✨ **Golden hour** 3:31:49 PM  ·  ⏳ **Day length** 7:52:45
-🌔 **Moon**: Waxing Gibbous (96% lit)
+🌅 **Sunrise** 8:40:45 AM  ·  🌇 **Sunset** 4:33:38 PM
+✨ **Golden hour** 3:32:24 PM  ·  ⏳ **Day length** 7:52:52
+🌕 **Moon**: Full Moon (99% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 7°C (feels 6°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 7°C (feels 4°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 `git` was written by Linus Torvalds in about 10 days in 2005.
+💡 The first computer bug was a real moth, taped into a logbook by Grace Hopper's team in 1947.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
 - [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
-- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
 - [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+- [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
 <!-- HN:end -->
 
 ---
