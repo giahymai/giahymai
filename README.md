@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 24 December 2026** — refreshed 00:42 CET
+📅 **Thursday, 24 December 2026** — refreshed 07:32 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:40:45 AM  ·  🌇 **Sunset** 4:33:38 PM
-✨ **Golden hour** 3:32:24 PM  ·  ⏳ **Day length** 7:52:52
-🌕 **Moon**: Full Moon (99% lit)
+🌅 **Sunrise** 8:41:09 AM  ·  🌇 **Sunset** 4:34:15 PM
+✨ **Golden hour** 3:33:04 PM  ·  ⏳ **Day length** 7:53:06
+🌕 **Moon**: Full Moon (100% lit)
 
-> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
+> 🔭 *Jupiter's Great Red Spot is a storm raging for at least 350 years.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 9°C (feels 6°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 11°C (feels 7°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The first computer bug was a real moth, taped into a logbook by Grace Hopper's team in 1947.
+💡 Ada Lovelace wrote the first algorithm intended for a machine, ~100 years before computers existed.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Shellvetica](https://eieio.games/shellvetica/)
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
-- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)
-- [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html)
+- [Shellvetica](https://eieio.games/shellvetica/)
+- [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
 <!-- HN:end -->
 
 ---
