@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 25 December 2026** — refreshed 00:37 CET
+📅 **Friday, 25 December 2026** — refreshed 07:19 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:41:09 AM  ·  🌇 **Sunset** 4:34:15 PM
-✨ **Golden hour** 3:33:04 PM  ·  ⏳ **Day length** 7:53:06
-🌕 **Moon**: Full Moon (100% lit)
+🌅 **Sunrise** 8:41:29 AM  ·  🌇 **Sunset** 4:34:56 PM
+✨ **Golden hour** 3:33:47 PM  ·  ⏳ **Day length** 7:53:26
+🌕 **Moon**: Full Moon (97% lit)
 
 > 🔭 *Jupiter's Great Red Spot is a storm raging for at least 350 years.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 11°C (feels 8°C) · Light drizzle
+🌡️ **Eindhoven**: 12°C (feels 9°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Ada Lovelace wrote the first algorithm intended for a machine, ~100 years before computers existed.
+💡 The first computer bug was a real moth, taped into a logbook by Grace Hopper's team in 1947.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)
 - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
 - [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
-- [Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 <!-- HN:end -->
 
 ---
