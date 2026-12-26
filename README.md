@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 26 December 2026** — refreshed 00:38 CET
+📅 **Saturday, 26 December 2026** — refreshed 07:16 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:41:29 AM  ·  🌇 **Sunset** 4:34:56 PM
-✨ **Golden hour** 3:33:47 PM  ·  ⏳ **Day length** 7:53:26
-🌕 **Moon**: Full Moon (97% lit)
+🌅 **Sunrise** 8:41:46 AM  ·  🌇 **Sunset** 4:35:39 PM
+✨ **Golden hour** 3:34:35 PM  ·  ⏳ **Day length** 7:53:53
+🌖 **Moon**: Waning Gibbous (92% lit)
 
-> 🔭 *Jupiter's Great Red Spot is a storm raging for at least 350 years.*
+> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 11°C (feels 10°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 11°C (feels 9°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -39,9 +39,9 @@
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
 - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
+- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 - [Inference Cooperative](https://docs.inference.coop/)
-- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
 <!-- HN:end -->
 
 ---
