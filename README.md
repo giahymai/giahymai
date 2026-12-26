@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 26 December 2026** — refreshed 07:16 CET
+📅 **Saturday, 26 December 2026** — refreshed 14:41 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 11°C (feels 9°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 11°C (feels 8°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
 - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 - [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
-- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
-- [Inference Cooperative](https://docs.inference.coop/)
+- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 <!-- HN:end -->
 
 ---
