@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 26 December 2026** — refreshed 23:33 CET
+📅 **Sunday, 27 December 2026** — refreshed 07:02 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:41:46 AM  ·  🌇 **Sunset** 4:35:39 PM
-✨ **Golden hour** 3:34:35 PM  ·  ⏳ **Day length** 7:53:53
-🌖 **Moon**: Waning Gibbous (92% lit)
+🌅 **Sunrise** 8:42:00 AM  ·  🌇 **Sunset** 4:36:26 PM
+✨ **Golden hour** 3:35:27 PM  ·  ⏳ **Day length** 7:54:26
+🌖 **Moon**: Waning Gibbous (84% lit)
 
-> 🔭 *Drive straight up at highway speed and you'd hit space in about an hour.*
+> 🔭 *A supermoon looks ~14% bigger and ~30% brighter than a micromoon.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 9°C (feels 6°C) · Light drizzle
+🌡️ **Eindhoven**: 6°C (feels 2°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The first computer bug was a real moth, taped into a logbook by Grace Hopper's team in 1947.
+💡 The first 1GB hard drive (1980) weighed over 250 kg and cost $40,000.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
 - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)
-- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)
+- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+- [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
 <!-- HN:end -->
 
 ---
