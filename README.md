@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 27 December 2026** — refreshed 07:02 CET
+📅 **Sunday, 27 December 2026** — refreshed 14:53 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 6°C (feels 2°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 8°C (feels 5°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
-- [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
 <!-- HN:end -->
 
 ---
