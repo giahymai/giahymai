@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Sunday, 27 December 2026** — refreshed 23:59 CET
+📅 **Monday, 28 December 2026** — refreshed 07:36 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:00 AM  ·  🌇 **Sunset** 4:36:26 PM
-✨ **Golden hour** 3:35:27 PM  ·  ⏳ **Day length** 7:54:26
-🌖 **Moon**: Waning Gibbous (84% lit)
+🌅 **Sunrise** 8:42:10 AM  ·  🌇 **Sunset** 4:37:15 PM
+✨ **Golden hour** 3:36:22 PM  ·  ⏳ **Day length** 7:55:05
+🌖 **Moon**: Waning Gibbous (74% lit)
 
-> 🔭 *A supermoon looks ~14% bigger and ~30% brighter than a micromoon.*
+> 🔭 *The Moon drifts ~3.8 cm farther from Earth every year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 7°C (feels 3°C) · Overcast 
+🌡️ **Eindhoven**: 10°C (feels 7°C) · Light drizzle
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 The first 1GB hard drive (1980) weighed over 250 kg and cost $40,000.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
-- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
-- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-- [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html)
+- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
+- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
 <!-- HN:end -->
 
 ---
