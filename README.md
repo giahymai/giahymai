@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Monday, 28 December 2026** — refreshed 17:57 CET
+📅 **Tuesday, 29 December 2026** — refreshed 03:37 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:10 AM  ·  🌇 **Sunset** 4:37:15 PM
-✨ **Golden hour** 3:36:22 PM  ·  ⏳ **Day length** 7:55:05
-🌖 **Moon**: Waning Gibbous (74% lit)
+🌅 **Sunrise** 8:42:17 AM  ·  🌇 **Sunset** 4:38:08 PM
+✨ **Golden hour** 3:37:22 PM  ·  ⏳ **Day length** 7:55:51
+🌗 **Moon**: Last Quarter (64% lit)
 
-> 🔭 *The Moon drifts ~3.8 cm farther from Earth every year.*
+> 🔭 *There are more stars in the universe than grains of sand on Earth's beaches.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 10°C (feels 7°C) · Patchy rain nearby
+🌡️ **Eindhoven**: 7°C (feels 4°C) · Overcast 
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 The first computer bug was a real moth, taped into a logbook by Grace Hopper's team in 1947.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
-- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)
-- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
-- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
+- [Time to DeClaude](https://de-claude.net/)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
 <!-- HN:end -->
 
 ---
