@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Tuesday, 29 December 2026** — refreshed 16:46 CET
+📅 **Wednesday, 30 December 2026** — refreshed 01:16 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:17 AM  ·  🌇 **Sunset** 4:38:08 PM
-✨ **Golden hour** 3:37:22 PM  ·  ⏳ **Day length** 7:55:51
-🌗 **Moon**: Last Quarter (64% lit)
+🌅 **Sunrise** 8:42:20 AM  ·  🌇 **Sunset** 4:39:04 PM
+✨ **Golden hour** 3:38:26 PM  ·  ⏳ **Day length** 7:56:43
+🌗 **Moon**: Last Quarter (54% lit)
 
 > 🔭 *There are more stars in the universe than grains of sand on Earth's beaches.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 8°C (feels 5°C) · Cloudy 
+🌡️ **Eindhoven**: 9°C (feels 6°C) · Patchy rain nearby
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
-- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)
-- [Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 <!-- HN:end -->
 
 ---
