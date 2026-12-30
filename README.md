@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Wednesday, 30 December 2026** — refreshed 15:54 CET
+📅 **Thursday, 31 December 2026** — refreshed 01:25 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:20 AM  ·  🌇 **Sunset** 4:39:04 PM
-✨ **Golden hour** 3:38:26 PM  ·  ⏳ **Day length** 7:56:43
-🌗 **Moon**: Last Quarter (54% lit)
+🌅 **Sunrise** 8:42:21 AM  ·  🌇 **Sunset** 4:40:02 PM
+✨ **Golden hour** 3:39:33 PM  ·  ⏳ **Day length** 7:57:41
+🌗 **Moon**: Last Quarter (43% lit)
 
 > 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌦️ **Eindhoven**: 9°C (feels 6°C) · Light rain
+☁️ **Eindhoven**: 7°C (feels 4°C) · Cloudy
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- [Why is it so hard to buy things that work? (2022)](https://danluu.com/nothing-works/)
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
 <!-- HN:end -->
 
 ---
