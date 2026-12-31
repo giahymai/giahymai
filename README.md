@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 31 December 2026** — refreshed 01:25 CET
+📅 **Thursday, 31 December 2026** — refreshed 07:43 CET
 <!-- DATE:end -->
 
 ---
@@ -22,26 +22,26 @@
 ✨ **Golden hour** 3:39:33 PM  ·  ⏳ **Day length** 7:57:41
 🌗 **Moon**: Last Quarter (43% lit)
 
-> 🔭 *A day on Venus is longer than its year.*
+> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 7°C (feels 4°C) · Cloudy
+🌡️ **Eindhoven**: 6°C (feels 2°C) · Light rain shower
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 Python is named after Monty Python, not the snake.
+💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [Request Your Claude Data](https://declauding.org/)
 - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 - [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
 <!-- HN:end -->
 
 ---
