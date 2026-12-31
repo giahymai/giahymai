@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 31 December 2026** — refreshed 16:08 CET
+📅 **Friday, 01 January 2027** — refreshed 01:18 CET
 <!-- DATE:end -->
 
 ---
@@ -18,15 +18,15 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:21 AM  ·  🌇 **Sunset** 4:40:02 PM
-✨ **Golden hour** 3:39:33 PM  ·  ⏳ **Day length** 7:57:41
-🌗 **Moon**: Last Quarter (43% lit)
+🌅 **Sunrise** 8:42:17 AM  ·  🌇 **Sunset** 4:41:03 PM
+✨ **Golden hour** 3:40:44 PM  ·  ⏳ **Day length** 7:58:45
+🌗 **Moon**: Last Quarter (33% lit)
 
 > 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 6°C (feels 2°C) · Cloudy
+☁️ **Eindhoven**: 4°C (feels -1°C) · Cloudy
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
 - [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
-- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
-- [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
+- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+- [Grok 5](https://spacexsi.com/news/grok-5)
 <!-- HN:end -->
 
 ---
