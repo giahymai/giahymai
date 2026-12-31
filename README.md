@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Thursday, 31 December 2026** — refreshed 07:43 CET
+📅 **Thursday, 31 December 2026** — refreshed 16:08 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 6°C (feels 2°C) · Light rain shower
+☁️ **Eindhoven**: 6°C (feels 2°C) · Cloudy
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [Request Your Claude Data](https://declauding.org/)
-- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-- [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)
+- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
+- [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916)
 <!-- HN:end -->
 
 ---
