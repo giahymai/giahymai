@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 01 January 2027** — refreshed 01:18 CET
+📅 **Friday, 01 January 2027** — refreshed 08:02 CET
 <!-- DATE:end -->
 
 ---
@@ -22,11 +22,11 @@
 ✨ **Golden hour** 3:40:44 PM  ·  ⏳ **Day length** 7:58:45
 🌗 **Moon**: Last Quarter (33% lit)
 
-> 🔭 *Sunlight takes about 8 minutes 20 seconds to reach Earth.*
+> 🔭 *There are more stars in the universe than grains of sand on Earth's beaches.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 4°C (feels -1°C) · Cloudy
+☁️ **Eindhoven**: 3°C (feels -2°C) · Overcast
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
 - [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
-- [Grok 5](https://spacexsi.com/news/grok-5)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
 <!-- HN:end -->
 
 ---
