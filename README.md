@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 01 January 2027** — refreshed 08:02 CET
+📅 **Friday, 01 January 2027** — refreshed 21:37 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 3°C (feels -2°C) · Overcast
+🌡️ **Eindhoven**: 0°C (feels -3°C) · Moderate or heavy sleet
 <!-- WEATHER:end -->
 ---
 
@@ -38,10 +38,10 @@
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
-- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-- [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+- [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
 <!-- HN:end -->
 
 ---
