@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Saturday, 02 January 2027** — refreshed 07:32 CET
+📅 **Saturday, 02 January 2027** — refreshed 15:18 CET
 <!-- DATE:end -->
 
 ---
@@ -26,7 +26,7 @@
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-☁️ **Eindhoven**: 2°C (feels -2°C) · Cloudy
+🌡️ **Eindhoven**: 4°C (feels 0°C) · Moderate or heavy sleet showers
 <!-- WEATHER:end -->
 ---
 
@@ -39,9 +39,9 @@
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
 - [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
-- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
-- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
-- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/)
 <!-- HN:end -->
 
 ---
