@@ -5,7 +5,7 @@
 </p>
 
 <!-- DATE:start -->
-📅 **Friday, 01 January 2027** — refreshed 21:37 CET
+📅 **Saturday, 02 January 2027** — refreshed 07:32 CET
 <!-- DATE:end -->
 
 ---
@@ -18,30 +18,30 @@
 </p>
 
 <!-- SKY:start -->
-🌅 **Sunrise** 8:42:17 AM  ·  🌇 **Sunset** 4:41:03 PM
-✨ **Golden hour** 3:40:44 PM  ·  ⏳ **Day length** 7:58:45
-🌗 **Moon**: Last Quarter (33% lit)
+🌅 **Sunrise** 8:42:11 AM  ·  🌇 **Sunset** 4:42:07 PM
+✨ **Golden hour** 3:41:58 PM  ·  ⏳ **Day length** 7:59:55
+🌘 **Moon**: Waning Crescent (24% lit)
 
-> 🔭 *There are more stars in the universe than grains of sand on Earth's beaches.*
+> 🔭 *A day on Venus is longer than its year.*
 <!-- SKY:end -->
 
 <!-- WEATHER:start -->
-🌡️ **Eindhoven**: 0°C (feels -3°C) · Moderate or heavy sleet
+☁️ **Eindhoven**: 2°C (feels -2°C) · Cloudy
 <!-- WEATHER:end -->
 ---
 
 
 ### 🧠 Dev fact of the day
 <!-- FACT:start -->
-💡 There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+💡 The '@' in email was chosen by Ray Tomlinson in 1971 because it was rarely used in names.
 <!-- FACT:end -->
 
 ### 📰 What's hot on Hacker News
 <!-- HN:start -->
-- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
-- [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
-- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
-- [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
 <!-- HN:end -->
 
 ---
